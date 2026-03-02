@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText android:hint="Employee Name"/>
+    <EditText android:hint="Employee ID"/>
+    <EditText android:hint="Phone"/>
+
+    <Spinner android:id="@+id/spDept"/>
+
+    <Button android:text="Save"/>
+
+    <ListView android:id="@+id/listEmp"/>
+</LinearLayout>
